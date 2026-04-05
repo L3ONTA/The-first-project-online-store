@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ product.title }}</title>
+    <link rel="stylesheet" href="styles_item.css">
+</head>
+<body>
+    <div class="product-page-container">
+        <div class="product-image-section">
+            <img src="{{ product.image.url }}" alt="{{ product.title }}">
+        </div>
+        <div class="product-details-section">
+            <h1>{{ product.title }}</h1>
+            <p class="product-price">${{ product.price }}</p>
+            <p><strong>Author:</strong> {{ product.author }}</p>
+            <p><strong>Genre:</strong> {{ product.genre }}</p>
+            <p><strong>Release :</strong> {{ product.release_date }}</p>
+            <p><strong>Quantity:</strong> {{ product.quantity }}</p>
+            <p><strong>Price:</strong> {{ product.price }}</p>
+            <p class="product-description">{{ product.description }}</p>
+            <p><strong>In Stock:</strong> {{ product.stock }}</p>
+            <button class="add-to-cart">Add to Cart</button>
+            <a href="{% url 'items' %}" class="back-to-list">Back to Items List</a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<div class="container">
+          <h2>Наши товары</h2>
+          <div class="product-grid">
+              {% for product in products %}
+              <div class="product-card">
+                  <img src="product1.jpg" alt="Product 1">
+                  <h3>{{ product.name }}</h3>
+                  <p class="price">{{ product.price }}</p>
+                  <button type="button" name="cart-button" value="{{ product.id }}">Добавить в корзину</button>
+              </div>
+              {% endfor %}
+
+
+
+          </div>
+      </div>
